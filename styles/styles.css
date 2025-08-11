@@ -1,0 +1,16 @@
+p {
+    font-size: 20px;
+    line-height: 1.5;
+    color: green;
+
+}
+
+.text-highlight {
+    background-color: pink;
+    padding: 5px;
+    border-radius: 3px;
+}
+
+
+*{font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
